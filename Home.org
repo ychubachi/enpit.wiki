@@ -1,5 +1,5 @@
 * はじめに
-Welcome to the [[./enPiT.org][enPiT]] wiki!
+Welcome to the [[enPiT]] wiki!
 
 [[./enPiT.org][What is enPiT?]]
 
