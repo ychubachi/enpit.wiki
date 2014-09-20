@@ -1,2 +1,2 @@
 シラバス
-- [[[http://aiit-enpit-wpro.s3.amazonaws.com/2014/04/8601a9ec17c421e34f2ab9745875c583.pdf][シラバス表紙140227 - 8601a9ec17c421e34f2ab9745875c583.pdf]]
+- [[http://aiit-enpit-wpro.s3.amazonaws.com/2014/04/8601a9ec17c421e34f2ab9745875c583.pdf][ビジネスアプリケーション演習シラバス（2014）]]
