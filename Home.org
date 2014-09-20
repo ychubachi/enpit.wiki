@@ -1,7 +1,5 @@
 * はじめに
 Welcome to the [[enPiT]] wiki!
 
-[[./enPiT.org][What is enPiT?]]
-
 * あいうえお
 あああああ
