@@ -1,0 +1,2 @@
+[[enPiT仮想化環境]]を起動するためのVagrantfileです．
+
