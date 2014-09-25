@@ -1,3 +1,4 @@
 - 1.8までの標準であったTest::Unitの代替
   - [[http://www.ruby-doc.org/stdlib-2.1.3/libdoc/test/unit/rdoc/Test/Unit.html][Module: Test::Unit (Ruby 2.1.3)]]
 - [[http://docs.ruby-lang.org/ja/2.0.0/library/minitest=2funit.html][library minitest/unit]]
+- [[http://www.sinatrarb.com/testing.html][Testing Sinatra with Rack::Test]]
