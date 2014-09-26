@@ -18,6 +18,11 @@
   - [[http://rakugle.herokuapp.com][Heroku]]
   - [[https://travis-ci.org/rivayama/rakugle][Travis CI]]
 
+* Team X
+  - [[https://github.com/Kj-sakai/team_e_enpit][GitHub]]
+  - [[http://afternoon-brushlands-7525.herokuapp.com][Heroku]]
+  - [[https://travis-ci.org/Kj-sakai/team_e_enpit][Travis CI]]
+
 * Team F
   - [[https://github.com/328--/rakuten_sold_out][GitHub]]
   - [[https://aqueous-headland-9882.herokuapp.com/][Heroku]]
@@ -32,8 +37,3 @@
   - [[https://github.com/shota817/enpit_travel][GitHub]]
   - [[http://peaceful-plains-3044.herokuapp.com/][Heroku]]
   - [[https://travis-ci.org/shota817/enpit_travel][Travis CI]]
-
-* Team X
-  - [[][GitHub]]
-  - [[][Heroku]]
-  - [[][Travis CI]]
