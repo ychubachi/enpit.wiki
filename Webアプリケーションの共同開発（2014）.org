@@ -1,3 +1,8 @@
+* Team B
+  - [[https://github.com/esodov/mini_prakuten][GitHub]]
+  - [[http://radiant-fjord-9562.herokuapp.com/][Heroku]]
+  - [[https://travis-ci.org/esodov/mini_prakuten][Travis CI]]
+
 * Team D
   - [[https://github.com/rivayama/rakugle][GitHub]]
   - [[http://rakugle.herokuapp.com][Heroku]]
