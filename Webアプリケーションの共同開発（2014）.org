@@ -2,3 +2,13 @@
   - [[https://github.com/rivayama/rakugle][GitHub]]
   - [[http://rakugle.herokuapp.com][Heroku]]
   - [[https://travis-ci.org/rivayama/rakugle][Travis CI]]
+
+* Team F
+  - [[https://github.com/328--/rakuten_sold_out][GitHub]]
+  - [[https://aqueous-headland-9882.herokuapp.com/][Heroku]]
+  - [[https://travis-ci.org/328--/rakuten_sold_out][Travis CI]]
+
+* Team X
+  - [[][GitHub]]
+  - [[][Heroku]]
+  - [[][Travis CI]]
