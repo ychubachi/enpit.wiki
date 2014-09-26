@@ -1,4 +1,4 @@
 * Team D
-  - GitHub :: https://github.com/rivayama/rakugle
+  - [[https://github.com/rivayama/rakugle][GitHub]]
   - Heroku :: http://rakugle.herokuapp.com
   - Travis CI :: https://travis-ci.org/rivayama/rakugle
