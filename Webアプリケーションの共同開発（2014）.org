@@ -18,6 +18,11 @@
   - [[https://aqueous-headland-9882.herokuapp.com/][Heroku]]
   - [[https://travis-ci.org/328--/rakuten_sold_out][Travis CI]]
 
+* Team G
+  - [[https://github.com/RAKUTN-AIIT-enpit-practice/rakuten_groupg][GitHub]]
+  - [[http://ancient-sands-9552.herokuapp.com/][Heroku]]
+  - [[https://travis-ci.org/syanao/rakuten_groupg][Travis CI]]
+
 * Team H
   - [[https://github.com/shota817/enpit_travel][GitHub]]
   - [[http://peaceful-plains-3044.herokuapp.com/][Heroku]]
