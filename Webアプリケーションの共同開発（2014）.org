@@ -18,7 +18,7 @@
   - [[http://rakugle.herokuapp.com][Heroku]]
   - [[https://travis-ci.org/rivayama/rakugle][Travis CI]]
 
-* Team G
+* Team E
   - [[https://github.com/Kj-sakai/team_e_enpit][GitHub]]
   - [[http://afternoon-brushlands-7525.herokuapp.com][Heroku]]
   - [[https://travis-ci.org/Kj-sakai/team_e_enpit][Travis CI]]
