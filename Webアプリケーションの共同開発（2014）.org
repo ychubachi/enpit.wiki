@@ -1,4 +1,4 @@
-# Team A
+* Team A
   - [[https://github.com/ToshiteruM/groupA][GitHub]]
   - [[http://quiet-springs-5501.herokuapp.com/][Heroku]]
   - [[https://travis-ci.org/ToshiteruM/groupA][Travis CI]]
