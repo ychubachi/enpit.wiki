@@ -1,6 +1,5 @@
-* 目次
-
-
+* enPiT Wiki
+  - enPiT関連の教材・成果物などを集約しています．
 
 * Bookmark
 - enPiT用box作成 :: [[https://github.com/ychubachi/vagrant_enpit][ychubachi/vagrant_enpit]]
