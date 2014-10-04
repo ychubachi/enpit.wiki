@@ -15,3 +15,6 @@ vagrant init ychubachi/enpit
 ```bash
 vagrant up
 ```
+
+# 関連URL
+* [Vagrant Cloud](https://vagrantcloud.com/ychubachi/boxes/enpit)
