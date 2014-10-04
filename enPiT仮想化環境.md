@@ -1,7 +1,7 @@
 # enPiT仮想環境の入手・起動方法
 
 enPiT仮想化環境とは，演習・分散PBL時に利用する仮想Linux環境で，開発に利用する各種ツールを導入したものです．
-Rails/GitHub/TravisCI/Herokuを用いたソフトウエア開発演習に利用できます．
+Ruby on Rails/GitHub/TravisCI/Herokuを用いたソフトウエア開発演習に利用できます．
 
 Vagrantで利用できるイメージファイル（box）であり，Vagrant Cloudで配布しています．
 なお，vagrantコマンドのバージョンは1.5以上でなくてはなりません．
