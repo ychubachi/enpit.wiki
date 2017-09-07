@@ -12,7 +12,7 @@
 
 ** その2
 1) あひる
-2) AT
+2) Team Half
 3) enPiTで学んだことのまとめ
 4) https://github.com/irish15/TeamDuck
 
@@ -29,10 +29,10 @@
 4) https://github.com/e155721/kazetachinu
 
 ** その5
-1)team half
-2)あひる
-3)enPiT合宿の紹介
-4)https://github.com/e155745/enpit_II_review
+1) team half
+2) 琉大オンリー
+3) enPiT合宿の紹介
+4) https://github.com/e155745/enpit_II_review
 
 * Bookmark
 - enPiT用box作成 :: [[https://github.com/ychubachi/vagrant_enpit][ychubachi/vagrant_enpit]]
