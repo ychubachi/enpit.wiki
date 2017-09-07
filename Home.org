@@ -1,6 +1,18 @@
 * enPiT Wiki
   - enPiT関連の教材・成果物などを集約しています．
 
+* 2017年夏合宿のプロダクト
+ 
+1) チームAT
+2) あひるチーム
+3) 近日公開予定速報
+4) https://github.com/SunagawaHiro/Team_AT
+
+1) あひる
+2) AT
+3) enPiTで学んだことのまとめ
+4) https://github.com/irish15/TeamDuck
+
 * Bookmark
 - enPiT用box作成 :: [[https://github.com/ychubachi/vagrant_enpit][ychubachi/vagrant_enpit]]
 - enPiT用Vagrant Croud :: [[https://vagrantcloud.com/ychubachi/boxes/enpit][ychubachi/enpit]]
